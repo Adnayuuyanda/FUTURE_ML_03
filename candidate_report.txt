@@ -1,0 +1,39 @@
+============================================================
+RESUME SCREENING SYSTEM - CANDIDATE REPORT
+============================================================
+
+Total candidates screened: 2484
+Job role: HR Manager
+
+TOP 5 CANDIDATES:
+----------------------------------------
+
+1. Candidate ID: 30862904
+   Overall Score: 55.78%
+   Category: HR
+   Matched Skills: 11/16
+   Needs Improvement: employee relations, benefits, hr policies, labor law, hris
+
+2. Candidate ID: 30563572
+   Overall Score: 54.22%
+   Category: HR
+   Matched Skills: 10/16
+   Needs Improvement: employee relations, benefits, hr policies, onboarding, labor law
+
+3. Candidate ID: 24184357
+   Overall Score: 53.29%
+   Category: HR
+   Matched Skills: 11/16
+   Needs Improvement: employee relations, talent acquisition, benefits, hr policies, onboarding
+
+4. Candidate ID: 16244633
+   Overall Score: 52.14%
+   Category: ARTS
+   Matched Skills: 11/16
+   Needs Improvement: employee relations, talent acquisition, benefits, hr policies, leadership
+
+5. Candidate ID: 12786012
+   Overall Score: 50.50%
+   Category: HR
+   Matched Skills: 10/16
+   Needs Improvement: employee relations, talent acquisition, benefits, hr policies, leadership
